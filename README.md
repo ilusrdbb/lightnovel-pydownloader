@@ -1,6 +1,6 @@
 # lightnovel-pydownloader
 
-[![Stars](https://img.shields.io/github/stars/ilusrdbb/lightnovel-pydownloader)](https://github.com/ilusrdbb/lightnovel-pydownloader) [![License](https://img.shields.io/github/license/ilusrdbb/lightnovel-pydownloader)](LICENSE) [![Release](https://img.shields.io/github/v/release/ilusrdbb/lightnovel-pydownloader)](https://github.com/ilusrdbb/lightnovel-pydownloader/releases)
+[![Stars](https://img.shields.io/github/stars/ilusrdbb/lightnovel-pydownloader)](https://github.com/ilusrdbb/lightnovel-pydownloader) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/ilusrdbb/lightnovel-pydownloader)](https://github.com/ilusrdbb/lightnovel-pydownloader/releases)
 
 日本轻小说翻译站爬虫导出 epub 工具  
 
